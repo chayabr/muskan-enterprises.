@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muskan Enterprises Magadi Road</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #fafafa;
+      color: #333;
+    }
+    header {
+      background: #e94e1b;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #e94e1b;
+    }
+    .contact {
+      background: #f7f7f7;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+    a {
+      color: #e94e1b;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Muskan Enterprises Magadi Road</h1>
+    <p>Your trusted supplier in Bangalore</p>
+  </header>
+
+  <section>
+    <h2>About Us</h2>
+    <p>Muskan Enterprises Magadi Road is a trusted business based in Bhuvaneshwari Nagar, Bangalore. We are committed to providing high-quality products and reliable services to our customers. Our goal is to deliver excellence with every order and build long-term relationships with our clients.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong><br>
+      Ground Floor, No 11/3, 8th Main Road,<br>
+      Bhuvaneshwari Nagar, Bangalore-23,<br>
+      Karnataka, India
+    </p>
+    <p><strong>Phone:</strong> <a href="tel:+919036094572">+91 90360 94572</a></p>
+    <p><strong>Email:</strong> <a href="mailto:info@muskanenterprises.com">info@muskanenterprises.com</a></p>
+  </section>
+
+  <footer>
+    &copy; 2025 Muskan Enterprises Magadi Road. All rights reserved.
+  </footer>
+</body>
+</html>
